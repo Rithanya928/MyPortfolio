@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rithanya M — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">Rithanya M</div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="btn resume-pill" href="resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <img src="rithanya.jpg" alt="Rithanya M" class="hero-photo" id="heroPhoto">
+        </div>
+
+        <div class="hero-right">
+          <div class="eyebrow">HELLO</div>
+          <h1 class="hero-title">I'm <span class="name-accent">Rithanya M</span></h1>
+          <p class="hero-sub">Computer Science Student • Web Developer • AI & Data Enthusiast</p>
+
+          <p class="lead">
+            I’m a Computer Science student focused on web development, data science, and AI-driven solutions.
+            I build responsive web apps, practical ML models, and user-centered interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn outline" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          </div>
+
+          <div class="socials">
+            <a href="https://github.com/Rithanya928" target="_blank" rel="noopener">GitHub</a>
+            <span>•</span>
+            <a href="https://www.linkedin.com/in/rithanya-m-73a901323" target="_blank" rel="noopener">LinkedIn</a>
+            <span>•</span>
+            <a href="mailto:rithanya928@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <div class="container about-grid">
+        <div class="about-left">
+          <img src="rithanya.jpg" alt="Rithanya" class="about-pic">
+          <div class="quick-info">
+            <p><strong>Name:</strong> Rithanya M</p>
+            <p><strong>Degree:</strong> B.Sc Computer Science (2023–2026)</p>
+            <p><strong>Location:</strong> Palakkad, Kerala</p>
+            <p><strong>Experience:</strong> Data Science / AI / UI-UX internships</p>
+          </div>
+
+          <h4>Certificates</h4>
+          <p><a class="cert-link" href="https://drive.google.com/drive/folders/1YkiXild_Rs7oggyW-jBQFLpBfWCGqJfI?usp=drive_link" target="_blank" rel="noopener">View Certificates</a></p>
+        </div>
+
+        <div class="about-right">
+          <h2>About Me</h2>
+          <p class="about-lead"><strong>I build practical web and ML projects that solve problems and provide great UX.</strong></p>
+          <p>I completed internships in Data Science and AI, focusing on data preprocessing, model-building and UI/UX design. I enjoy combining visual design with well-tested code to deliver working solutions.</p>
+
+          <div class="meta-list">
+            <div><span class="meta-key">Profile:</span> Computer Science & Technology</div>
+            <div><span class="meta-key">Domain:</span> Web Development, ML, UI/UX</div>
+            <div><span class="meta-key">Languages:</span> English, Tamil, Malayalam</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-row"><span>HTML</span><span>90%</span></div>
+            <div class="skill-bar"><span data-width="90%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>CSS</span><span>85%</span></div>
+            <div class="skill-bar"><span data-width="85%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar"><span data-width="75%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Python</span><span>82%</span></div>
+            <div class="skill-bar"><span data-width="82%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Machine Learning</span><span>78%</span></div>
+            <div class="skill-bar"><span data-width="78%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>MySQL / SQL</span><span>70%</span></div>
+            <div class="skill-bar"><span data-width="70%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img src="todo.png" alt="To-Do List" onerror="this.style.display='none'">
+            <h3>To-Do List Web App</h3>
+            <p>Responsive To-Do list app (HTML/CSS/JS) with add/edit/remove tasks and localStorage persistence.</p>
+            <a class="link" href="https://github.com/Rithanya928/codsoft/tree/main/TO-DO-LIST" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img src="heart.png" alt="Heart Disease" onerror="this.style.display='none'">
+            <h3>Heart Disease Predictor</h3>
+            <p>Supervised ML model predicting heart disease with preprocessing, evaluation and performance metrics (~85% accuracy).</p>
+            <a class="link" href="https://github.com/Rithanya928" target="_blank" rel="noopener">View Project →</a>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <img src="titanic.png" alt="Titanic" onerror="this.style.display='none'">
+            <h3>Titanic — Missing Values Handling</h3>
+            <p>Feature engineering and cleaning of Titanic dataset to improve downstream predictive performance.</p>
+            <a class="link" href="https://github.com/Rithanya928/codsoft/tree/main/Titanic%20Missing%20Values%20Handling%20MINOR%20PROJECT%201" target="_blank" rel="noopener">View Project →</a>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <img src="calculator.png" alt="Calculator" onerror="this.style.display='none'">
+            <h3>Simple Calculator</h3>
+            <p>Interactive calculator using JavaScript for basic arithmetic and keyboard support.</p>
+            <a class="link" href="https://github.com/Rithanya928/codsoft/tree/main/SIMPLE%20CALCULATER" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card">
+            <img src="image_caption.png" alt="Image Caption" onerror="this.style.display='none'">
+            <h3>Image Caption Generator</h3>
+            <p>CNN + NLP pipeline to generate captions from images (model prototype + evaluation).</p>
+            <a class="link" href="https://github.com/Rithanya928" target="_blank" rel="noopener">View Project →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="section reveal">
+      <div class="container">
+        <h2>Resume</h2>
+        <p class="center">Open or download my resume (PDF) and view certificates.</p>
+        <div class="resume-cta">
+          <a class="btn big" href="resume.pdf" target="_blank" rel="noopener">Click to View Resume</a>
+          <a class="btn outline" href="https://drive.google.com/drive/folders/1YkiXild_Rs7oggyW-jBQFLpBfWCGqJfI?usp=drive_link" target="_blank" rel="noopener">View Certificates</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>📍 Chemmanathodu, Kannimari, Palakkad, Kerala - 678507</p>
+          <p>📞 +91 62389 88564</p>
+          <p>✉️ <a href="mailto:rithanya928@gmail.com">rithanya928@gmail.com</a></p>
+        </div>
+
+        <div>
+          <h2>Find me</h2>
+          <p><a href="https://github.com/Rithanya928" target="_blank" rel="noopener">GitHub</a> • <a href="https://www.linkedin.com/in/rithanya-m-73a901323" target="_blank" rel="noopener">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-foot">
+    <div class="container">
+      <p>© <span id="year"></span> Rithanya M — Built with HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
